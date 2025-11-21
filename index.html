@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>InfoStep — офлайн-информационный портал</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#2b6cb0" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-row">
+      <h1 id="appTitle">InfoStep</h1>
+      <div class="lang-switch">
+        <label for="langSelect" class="sr-only">Язык</label>
+        <select id="langSelect" aria-label="Выбор языка">
+          <option value="ru">Русский</option>
+          <option value="kz">Қазақша</option>
+        </select>
+      </div>
+    </div>
+    <p id="subtitle" class="subtitle">Информационный портал для сельских районов (офлайн)</p>
+  </header>
+
+  <main class="container">
+    <section class="search">
+      <input id="searchInput" type="search" placeholder="Поиск информации..." aria-label="Поиск" />
+      <button id="btnSync">Обновить (при подключении)</button>
+    </section>
+
+    <section id="packsSection" class="packs">
+      <h2 id="packsHeader">Оффлайн-пакеты</h2>
+      <div id="packsList" class="list"></div>
+    </section>
+
+    <section id="articleSection" class="article hidden">
+      <button id="backBtn" class="small">← Назад</button>
+      <h2 id="articleTitle"></h2>
+      <div id="articleContent"></div>
+    </section>
+
+    <section class="help">
+      <h3 id="howHeader">Как пользоваться</h3>
+      <ol>
+        <li id="how1">Загрузите нужные оффлайн-пакеты (например: «Учебные материалы»).</li>
+        <li id="how2">Откройте статью — она сохранится в кэше и будет доступна без интернета.</li>
+        <li id="how3">При появлении Wi‑Fi нажмите «Обновить» для загрузки новых данных.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small id="footerText">InfoStep — демо PWA. Разработано как часть социального ИТ-проекта.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
